@@ -17,7 +17,8 @@
 
 ## Connect With Me
 - LinkedIn : 
-- Email :
+- Email : ali1786me@gmail.com
+
 - 
 ### 📊 GitHub Analytics & Contribution Streak
 
