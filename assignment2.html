@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Corner - Restaurant Menu</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        th {
+            background-color: #ff9800;
+            color: white;
+            font-size: 18px;
+        }
+
+        table {
+            width: 80%;
+            border-collapse: collapse;
+            margin: 20px auto;
+        }
+
+        th, td {
+            border: 1px solid #555;
+            padding: 12px;
+            text-align: center;
+        }
+
+        tr:nth-child(even) {
+            background-color: #fff3e0;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <!-- Inline CSS -->
+        <h1 style="color: #e65100; font-size: 40px;">
+            Food Corner
+        </h1>
+
+        <p>
+            Welcome to Food Corner – delicious food, refreshing drinks,
+            and great taste all in one place!
+        </p>
+    </header>
+
+    <!-- Restaurant Image -->
+    <section>
+        <img
+            src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4"
+            alt="Restaurant"
+            width="600"
+            height="300"
+        >
+    </section>
+
+    <!-- Menu -->
+    <section>
+        <h2>Our Menu</h2>
+
+        <table>
+            <tr>
+                <th>Item</th>
+                <th>Category</th>
+                <th>Price</th>
+            </tr>
+
+            <tr>
+                <td>Pizza</td>
+                <td>Main Course</td>
+                <td>₹250</td>
+            </tr>
+
+            <tr>
+                <td>Burger</td>
+                <td>Fast Food</td>
+                <td>₹150</td>
+            </tr>
+
+            <tr>
+                <td>Pasta</td>
+                <td>Main Course</td>
+                <td>₹200</td>
+            </tr>
+
+            <tr>
+                <td>Cold Coffee</td>
+                <td>Beverage</td>
+                <td>₹100</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Special Items -->
+    <section class="special">
+        <h2>Special Items</h2>
+
+        <ul>
+            <li>Cheese Burst Pizza</li>
+            <li>Special Food Corner Burger</li>
+            <li>Chocolate Brownie</li>
+        </ul>
+    </section>
+
+    <!-- Visit Us -->
+    <section>
+        <h2>Visit Us</h2>
+
+        <p>
+            Come and enjoy delicious food with us!
+        </p>
+
+        <a href="https://www.google.com/maps" target="_blank">
+            Visit Us
+        </a>
+    </section>
+
+    <!-- Feedback Form -->
+    <section class="feedback">
+        <h2>Feedback Form</h2>
+
+        <form>
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <br><br>
+
+            <label>Rating:</label>
+
+            <input type="radio" id="one" name="rating" value="1">
+            <label for="one">1</label>
+
+            <input type="radio" id="two" name="rating" value="2">
+            <label for="two">2</label>
+
+            <input type="radio" id="three" name="rating" value="3">
+            <label for="three">3</label>
+
+            <input type="radio" id="four" name="rating" value="4">
+            <label for="four">4</label>
+
+            <input type="radio" id="five" name="rating" value="5">
+            <label for="five">5</label>
+
+            <br><br>
+
+            <label for="feedback">Feedback:</label>
+            <br>
+
+            <textarea
+                id="feedback"
+                name="feedback"
+                rows="5"
+                cols="40"
+                placeholder="Write your feedback here..."
+            ></textarea>
+
+            <br><br>
+
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Food Corner | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
+/* External CSS */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff8f0;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+header {
+    background-color: #ffe0b2;
+    padding: 25px;
+}
+
+header p {
+    color: #555;
+    font-size: 18px;
+}
+
+section {
+    margin: 25px auto;
+    width: 80%;
+}
+
+h2 {
+    color: #e65100;
+    font-size: 28px;
+}
+
+img {
+    border-radius: 10px;
+    max-width: 100%;
+}
+
+.special {
+    background-color: #fff3e0;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.special ul {
+    display: inline-block;
+    text-align: left;
+    font-size: 18px;
+}
+
+.special li {
+    margin: 10px;
+}
+
+a {
+    color: #e65100;
+    font-size: 18px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.feedback {
+    background-color: #ffe0b2;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    padding: 8px;
+    border: 1px solid #777;
+    border-radius: 5px;
+}
+
+input[type="submit"] {
+    background-color: #e65100;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input[type="submit"]:hover {
+    background-color: #bf360c;
+}
+
+/* External CSS for paragraph/footer */
+footer {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    font-size: 16px;
+}
