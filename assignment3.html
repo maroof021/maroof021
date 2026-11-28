@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+
+    <style>
+        /* Element selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f6ff;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        header {
+            background-color: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* ID selector */
+        #title {
+            font-size: 36px;
+            margin: 5px;
+        }
+
+        nav {
+            margin-top: 15px;
+        }
+
+        /* Inline demonstration */
+        nav a {
+            display: inline;
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            font-size: 17px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            padding: 30px;
+        }
+
+        /* Class selector */
+        .profile-card {
+            display: block;
+            width: 500px;
+            min-height: 450px;
+            background-color: white;
+            border: 3px solid #1e3a8a;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 20px auto;
+            text-align: center;
+            box-shadow: 0 4px 10px gray;
+        }
+
+        .profile-card img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            border: 4px solid #1e3a8a;
+        }
+
+        .profile-card h2 {
+            color: #1e3a8a;
+            font-size: 28px;
+        }
+
+        .profile-card p {
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        /* Inline-block demonstration */
+        .skill {
+            display: inline-block;
+            background-color: #dbeafe;
+            color: #1e3a8a;
+            border: 1px solid #1e3a8a;
+            padding: 8px 15px;
+            margin: 5px;
+            border-radius: 5px;
+        }
+
+        .goals {
+            width: 500px;
+            margin: 25px auto;
+            background-color: white;
+            border: 2px solid #1e3a8a;
+            padding: 20px;
+            text-align: left;
+        }
+
+        .goals h2,
+        .skills h2 {
+            color: #1e3a8a;
+        }
+
+        .skills {
+            width: 500px;
+            margin: 25px auto;
+            background-color: white;
+            border: 2px solid #1e3a8a;
+            padding: 20px;
+        }
+
+        footer {
+            background-color: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1 id="title">Student Profile</h1>
+
+        <nav>
+            <a href="#profile">Home</a>
+            <a href="#skills">Skills</a>
+            <a href="#goals">Goals</a>
+        </nav>
+    </header>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Student Profile -->
+        <section id="profile" class="profile-card">
+
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwFOT4lfR0-YPWFK5rkm4YU_AIFQSPzGyF8NHnFNO_UA&s=10"
+                alt="Student Profile Image"
+                width="160"
+                height="160"
+                title="Student Profile">
+
+            <h2>MAROOF ALI</h2>
+
+            <h3>BACHELOR OF COMPUTER APPLICATIONS (BCA)</h3>
+
+            <p>
+                I am a motivated computer science student interested in
+                web development, programming and new technologies.
+                I enjoy learning new skills and working on creative projects.
+            </p>
+
+        </section>
+
+
+        <!-- Skills -->
+        <section id="skills" class="skills">
+
+            <h2>My Skills</h2>
+
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">Python</span>
+            <span class="skill">Java</span>
+            <span class="skill">Communication</span>
+
+        </section>
+
+
+        <!-- Career Goals -->
+        <section id="goals" class="goals">
+
+            <h2>Career / Learning Goals</h2>
+
+            <ol>
+                <li>Learn advanced HTML and CSS.</li>
+                <li>Improve programming skills.</li>
+                <li>Build real-world projects.</li>
+                <li>Develop professional skills.</li>
+                <li>Become a successful software developer.</li>
+            </ol>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Student Profile | All Rights Reserved</p>
+    </footer>
+
+</body>
+
+</html>
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>College Course Information</title>
+
+    <style>
+        /* Element selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f9ff;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        header {
+            background-color: #2563eb;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            font-size: 35px;
+        }
+
+        main {
+            width: 80%;
+            margin: 30px auto;
+        }
+
+        /* ID selector */
+        #course {
+            background-color: white;
+            border: 3px solid #2563eb;
+            padding: 25px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        #course img {
+            width: 500px;
+            height: 250px;
+            border-radius: 10px;
+            border: 2px solid #2563eb;
+        }
+
+        /* Class selector */
+        .info {
+            background-color: #eff6ff;
+            border: 2px solid #60a5fa;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        .info p {
+            font-size: 18px;
+        }
+
+        .subjects {
+            background-color: white;
+            padding: 20px;
+            border: 2px solid #2563eb;
+            margin: 20px 0;
+        }
+
+        .subjects li {
+            margin: 10px;
+            font-size: 17px;
+        }
+
+        /* Inline demonstration */
+        .college-link {
+            display: inline;
+            color: #2563eb;
+            font-weight: bold;
+        }
+
+        /* Inline-block demonstration */
+        .course-name {
+            display: inline-block;
+            background-color: #dbeafe;
+            padding: 8px 15px;
+            margin: 5px;
+            border: 1px solid #2563eb;
+            border-radius: 5px;
+        }
+
+        /* Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th {
+            background-color: #2563eb;
+            color: white;
+            font-size: 18px;
+        }
+
+        th, td {
+            border: 1px solid #555;
+            padding: 12px;
+            text-align: center;
+        }
+
+        tr:nth-child(even) {
+            background-color: #eff6ff;
+        }
+
+        footer {
+            background-color: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>College Course Information</h1>
+    </header>
+
+
+    <main>
+
+        <!-- Course Information -->
+        <section id="course">
+
+            <h2>Computer Science Engineering</h2>
+
+            <img
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475"
+                alt="Computer Science Course"
+                width="500"
+                height="250">
+
+            <div class="info">
+
+                <p>
+                    <strong>College Name:</strong>
+                    KR MANGALAM UNIVERSITY
+                </p>
+
+                <p>
+                    <strong>Course Name:</strong>
+                    <span class="course-name">
+                        BACHELOR OF COMPUTER APPLICATIONS (BCA)
+                    </span>
+                </p>
+
+                <p>
+                    <strong>Duration:</strong>
+                    4 Years
+                </p>
+
+                <p>
+                    <strong>Eligibility:</strong>
+                    10+2 with Mathematics and minimum required marks.
+                </p>
+
+            </div>
+
+            <p>
+                Visit the college website:
+                <a
+                    class="college-link"
+                    href="https://www.google.com"
+                    target="_blank">
+                    College Website
+                </a>
+            </p>
+
+        </section>
+
+
+        <!-- Course Subjects -->
+        <section class="subjects">
+
+            <h2>Course Subjects</h2>
+
+            <ul>
+                <li>Programming Fundamentals</li>
+                <li>Data Structures</li>
+                <li>Database Management Systems</li>
+                <li>Web Development</li>
+            </ul>
+
+        </section>
+
+
+        <!-- Admission Steps -->
+        <section class="subjects">
+
+            <h2>Admission Steps</h2>
+
+            <ol>
+                <li>Complete the application form.</li>
+                <li>Submit required documents.</li>
+                <li>Appear for the admission process.</li>
+                <li>Complete fee payment and enrollment.</li>
+            </ol>
+
+        </section>
+
+
+        <!-- Course Table -->
+        <section class="subjects">
+
+            <h2>Semester Course Details</h2>
+
+            <table>
+
+                <tr>
+                    <th>Semester</th>
+                    <th>Subject</th>
+                    <th>Credits</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Programming Fundamentals</td>
+                    <td>4</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Data Structures</td>
+                    <td>4</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Database Management</td>
+                    <td>4</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>Web Development</td>
+                    <td>3</td>
+                </tr>
+
+            </table>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 KR MANGALAM UNIVERSITY</p>
+    </footer>
+
+</body>
+
+</html>
